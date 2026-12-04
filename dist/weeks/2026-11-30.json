@@ -307,7 +307,43 @@
       "fetchedAt": "2026-12-03T18:34:18.883Z",
       "parseStatus": "parsed",
       "week": "2026-11-30"
+    },
+    {
+      "id": "r-1e607c41d99c565b",
+      "storeId": "s-cbc0f7e2391db9b0",
+      "storeName": "台中港三井",
+      "region": "台中市",
+      "productCode": "CX-20",
+      "productName": "CX-20 豪華改造組C -",
+      "startTime": "11:00",
+      "startsAt": "2026-12-04T11:00:00+08:00",
+      "endsAt": "2026-12-05T20:30:00+08:00",
+      "periodText": "2026/12/04 11:00 ～ 2026/12/05 20:30",
+      "lineUrl": "https://lin.ee/9fohUlZ",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0TFwfCzXj1noWUPJybzWtCP3BM8zk5dVbYjpdaAT9QyEaDwxY3n295HV6NDNvEXAvl&id=61593044811347",
+      "sourceType": "facebook-public-post",
+      "fetchedAt": "2026-12-04T00:28:29.649Z",
+      "parseStatus": "parsed",
+      "week": "2026-11-30"
+    },
+    {
+      "id": "r-67bd565c18fe52d3",
+      "storeId": "s-cbc0f7e2391db9b0",
+      "storeName": "台中港三井",
+      "region": "台中市",
+      "productCode": "BX-54",
+      "productName": "BX-54 凱旋極神0-70LP -",
+      "startTime": "11:00",
+      "startsAt": "2026-12-04T11:00:00+08:00",
+      "endsAt": "2026-12-05T20:30:00+08:00",
+      "periodText": "2026/12/04 11:00 ～ 2026/12/05 20:30",
+      "lineUrl": "https://lin.ee/Y49M9pQ",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0TFwfCzXj1noWUPJybzWtCP3BM8zk5dVbYjpdaAT9QyEaDwxY3n295HV6NDNvEXAvl&id=61593044811347",
+      "sourceType": "facebook-public-post",
+      "fetchedAt": "2026-12-04T00:28:29.649Z",
+      "parseStatus": "parsed",
+      "week": "2026-11-30"
     }
   ],
-  "updatedAt": "2026-12-03T19:52:31.216Z"
+  "updatedAt": "2026-12-04T00:33:55.631Z"
 }
